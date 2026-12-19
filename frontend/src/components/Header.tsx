@@ -37,7 +37,7 @@ export const Header: React.FC = () => {
             <Terminal className="w-5 h-5 text-white" />
           </div>
           <span className="text-base font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-            CodeLens AI
+            CodeCompass AI
           </span>
         </div>
 
